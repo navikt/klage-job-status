@@ -1,4 +1,4 @@
-FROM europe-north1-docker.pkg.dev/cgr-nav/pull-through/nav.no/node:26-slim@sha256:397e0b56ea905f42291f51faa81608dae7ee2a71f6fd8ccea3c2f15c26f69cf8
+FROM europe-north1-docker.pkg.dev/cgr-nav/pull-through/nav.no/node:26-slim@sha256:8c94c992cadaac6135656903d0790ccec8bbe7d439bf72a90bfe25c808814c2e
 
 WORKDIR /app
 
