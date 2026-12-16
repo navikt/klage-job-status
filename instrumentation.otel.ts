@@ -17,7 +17,7 @@ const sdk = new NodeSDK({
   resource: resourceFromAttributes({
     [ATTR_SERVICE_NAME]: 'klage-job-status',
   }),
-  spanProcessor: new BatchSpanProcessor(new OTLPTraceExporter()),
+  spanProcessors: [new BatchSpanProcessor(new OTLPTraceExporter())],
   instrumentations: [
     new DnsInstrumentation(),
     new HttpInstrumentation(),
