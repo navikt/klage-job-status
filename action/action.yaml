@@ -1,26 +1,26 @@
-name: 'Job status'
+name: "Job status"
 
-description: 'Check status for job'
+description: "Check status for job"
 
 inputs:
   api_key:
-    description: 'Read API key'
+    description: "Read API key"
     required: true
   job_id:
-    description: 'ID for the job to check'
+    description: "ID for the job to check"
     required: true
   fail:
-    description: 'Fail if job is failed'
+    description: "Fail if job is failed"
     required: false
-    default: 'true'
+    default: "true"
   fail_on_unknown:
-    description: 'Fail if job status is unknown'
+    description: "Fail if job status is unknown"
     required: false
-    default: 'true'
+    default: "true"
 
 outputs:
   status:
-    description: 'Job status'
+    description: "Job status"
     value: ${{ steps.status.outputs.status }}
 
 runs:

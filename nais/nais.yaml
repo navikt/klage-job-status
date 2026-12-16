@@ -7,7 +7,7 @@ metadata:
     team: klage
 spec:
   port: 3000
-  image: {{image}}
+  image: { { image } }
   replicas:
     min: 2
     max: 3

@@ -1,4 +1,5 @@
 # Stack
+
 - Bun and Bun tests
 - NextJS
 - TypeScript
@@ -6,6 +7,7 @@
 - Playwright
 
 # Rules
+
 - TypeScript strict mode
 - No implicit boolean conversions
 - No type coercion
